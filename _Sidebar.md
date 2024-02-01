@@ -1,0 +1,1 @@
+İlk oyun deneyimi olacak birazcık zor oyun ama yapacağım işte hep oyun yapmak için oluyordum
